@@ -71,6 +71,3 @@ Results of one run on PanTSMini labels (9,344 cases) are in [`results/`](results
 
 ![Histograms of CBD mask volume, pieces, length, radius, distance to pancreas and slice thickness](results/distributions.png)
 
-## Data
-
-Do not commit label or image data. Check the license of the dataset you use (PanTS: CC BY-NC-SA 4.0).
