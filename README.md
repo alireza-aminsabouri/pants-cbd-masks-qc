@@ -69,6 +69,8 @@ The score uses geometry only. It prefers typical, thin-slice cases and may drop 
 
 Results of one run on PanTSMini labels (9,344 cases) are in [`results/`](results/README.md).
 
+![Histograms of CBD mask volume, pieces, length, radius, distance to pancreas and slice thickness](results/distributions.png)
+
 ## Data
 
 Do not commit label or image data. Check the license of the dataset you use (PanTS: CC BY-NC-SA 4.0).

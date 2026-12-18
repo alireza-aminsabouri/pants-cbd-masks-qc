@@ -16,6 +16,16 @@ Only label files were read. No CT image was opened.
 
 The per-case table (`cbd_per_case.csv`) is not in this repository. Run the notebook to make it.
 
+## Plots
+
+![Histograms of CBD mask volume, pieces, length, radius, distance to pancreas and slice thickness](distributions.png)
+
+*Distribution of the CBD mask measures over all 9,344 cases.*
+
+![Volume, length and radius of the best 200 cases compared with all cases](best_vs_all.png)
+
+*The best 200 cases (proxy score) compared with all cases.*
+
 ## Main findings
 
 - 3,761 of 9,344 cases (40%) have no flag.
