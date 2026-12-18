@@ -1,0 +1,8 @@
+nibabel
+numpy
+scipy
+scikit-image
+pandas
+matplotlib
+tqdm
+notebook

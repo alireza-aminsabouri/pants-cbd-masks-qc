@@ -1,0 +1,12 @@
+# data and results: do not commit
+PanTS_labels/
+*.nii
+*.nii.gz
+*.tar.gz
+qc_out/
+# python / jupyter
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
