@@ -1,0 +1,9 @@
+,0
+cases,9344
+empty_cases,1253
+empty_pct,13.41
+fragmented_pct_of_nonempty,49.57
+"volume_mm3_percentiles(1,5,25,50,75,95,99)","[9.0, 68.0, 633.0, 1256.0, 2115.0, 4589.0, 10959.0]"
+mean_radius_mm_median,2.12
+slice_thickness_mm_median,1.25
+flagged_cases,5583

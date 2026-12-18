@@ -65,6 +65,10 @@ A flag is a warning, not proof of an error.
 
 The score uses geometry only. It prefers typical, thin-slice cases and may drop real but unusual ducts. Check the selected cases by eye (for example in 3D Slicer).
 
+## Results
+
+Results of one run on PanTSMini labels (9,344 cases) are in [`results/`](results/README.md).
+
 ## Data
 
 Do not commit label or image data. Check the license of the dataset you use (PanTS: CC BY-NC-SA 4.0).
